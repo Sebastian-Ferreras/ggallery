@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GGallery.Core/GGallery.Core.csproj" />
+    <Project Path="src/GGallery.Data/GGallery.Data.csproj" />
+    <Project Path="src/GGallery.Test/GGallery.Test.csproj" />
+    <Project Path="src/GGallery.Web/GGallery.Web.csproj" />
+  </Folder>
+</Solution>
