@@ -1,17 +1,11 @@
-using GGallery.Data;
-using Microsoft.Data.Sqlite;
-using Microsoft.EntityFrameworkCore;
+using GGallery.Web.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
 
-// La ruta relativa de SQLite se resuelve contra ContentRootPath y no contra el directorio de ejecucion
-var connectionString = new SqliteConnectionStringBuilder(
-    builder.Configuration.GetConnectionString("DefaultConnection"));
-connectionString.DataSource = Path.Combine(builder.Environment.ContentRootPath, connectionString.DataSource);
-builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(connectionString.ToString()));
+builder.Services.AddDatabase(builder.Configuration, builder.Environment);
 
 var app = builder.Build();
 
