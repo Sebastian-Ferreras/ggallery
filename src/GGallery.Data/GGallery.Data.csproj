@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GGallery.Core\GGallery.Core.csproj" />
+  </ItemGroup>
+
+</Project>
