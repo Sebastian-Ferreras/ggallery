@@ -2,6 +2,10 @@
 
 -
 
+## Funcionalidad
+
+F-XX
+
 ## Cómo probarlo
 
 1.
@@ -14,6 +18,8 @@
 ## Definición de terminado
 
 - [ ] Compila sin advertencias
-- [ ] Los endpoints o pantallas se probaron a mano
+- [ ] Cumple la ficha de la funcionalidad
+- [ ] Ids estables en los elementos nuevos
+- [ ] Probado manualmente
 - [ ] Tiene validaciones y manejo de errores
 - [ ] El README se actualizó si cambia algo de uso
