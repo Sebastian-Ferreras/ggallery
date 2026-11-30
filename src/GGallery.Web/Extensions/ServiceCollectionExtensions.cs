@@ -1,3 +1,5 @@
+using GGallery.Core.Interfaces;
+using GGallery.Core.Services;
 using GGallery.Data;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
@@ -18,5 +20,13 @@ public static class ServiceCollectionExtensions
         connectionString.DataSource = Path.Combine(environment.ContentRootPath, connectionString.DataSource);
 
         return services.AddDbContext<AppDbContext>(options => options.UseSqlite(connectionString.ToString()));
+    }
+
+    public static IServiceCollection AddAppServices(this IServiceCollection services)
+    {
+        services.AddSingleton(TimeProvider.System);
+        services.AddSingleton<IPasswordHasher, BcryptPasswordHasher>();
+
+        return services;
     }
 }
